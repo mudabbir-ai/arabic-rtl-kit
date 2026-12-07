@@ -50,7 +50,7 @@ arabic-rtl-kit rules                                      # قائمة القو�
 ## English
 
 Open-source checks and fixes for Arabic right-to-left text in plain text, HTML and Word (.docx) files.
-Standard library only, Python 3.9+.
+Standard library only, Python 3.10+.
 
 | Rule | Checks |
 |---|---|
