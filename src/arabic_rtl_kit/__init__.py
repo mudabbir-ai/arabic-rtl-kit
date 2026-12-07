@@ -2,4 +2,4 @@
 __version__ = "0.1.0"
 
 from .core import check_text, fix_text  # noqa: F401
-from .formats import check_docx, check_html  # noqa: F401
+from .formats import check_csv, check_docx, check_html  # noqa: F401
