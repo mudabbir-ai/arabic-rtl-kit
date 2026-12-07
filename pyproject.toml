@@ -1,16 +1,22 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "arabic-rtl-kit"
 version = "0.1.0"
-description = "Check and fix Arabic right-to-left text issues in text, HTML and Word files"
+description = "Check and fix Arabic right-to-left text issues in text, CSV, HTML and Word files"
 readme = "README.md"
-license = {text = "MIT"}
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
-keywords = ["arabic", "rtl", "bidi", "docx", "html", "lint"]
-classifiers = ["Natural Language :: Arabic", "Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License"]
+keywords = ["arabic", "rtl", "bidi", "docx", "html", "csv", "lint"]
+classifiers = ["Natural Language :: Arabic", "Programming Language :: Python :: 3"]
+
+[project.urls]
+Homepage = "https://github.com/mudabbir-ai/arabic-rtl-kit"
+Issues = "https://github.com/mudabbir-ai/arabic-rtl-kit/issues"
+Changelog = "https://github.com/mudabbir-ai/arabic-rtl-kit/blob/main/CHANGELOG.md"
 
 [project.scripts]
 arabic-rtl-kit = "arabic_rtl_kit.cli:main"
