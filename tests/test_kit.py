@@ -1283,3 +1283,21 @@ def test_c4r1_code_unchanged(s):
 ])
 def test_c4r1_prose_after_blank_line(src, expected):
     assert fix_text(src, markdown=True) == expected
+
+
+def test_docs_have_no_unpaired_backtick_runs():
+    # GitHub renders a bare ``` inside a paragraph as literal text and then
+    # stops pairing the code spans after it, so <pre> etc. leak as raw HTML.
+    # Outside fences, a run of three backticks must be wrapped as `` ``` ``.
+    import re
+    root = Path(__file__).resolve().parent.parent
+    for doc in sorted(root.glob("*.md")):
+        in_fence = False
+        for n, line in enumerate(doc.read_text(encoding="utf-8").splitlines(), 1):
+            if re.match(r"\s*```", line):
+                in_fence = not in_fence
+                continue
+            if in_fence:
+                continue
+            bare = re.sub(r"`` ``` ``", "", line)
+            assert "```" not in bare, f"{doc.name}:{n}: wrap ``` as `` ``` ``"
