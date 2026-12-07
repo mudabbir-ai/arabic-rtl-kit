@@ -20,7 +20,7 @@
 ### التثبيت
 
 ```bash
-pip install git+https://github.com/<ORG>/arabic-rtl-kit
+pip install git+https://github.com/mudabbir-ai/arabic-rtl-kit
 ```
 
 ### الاستخدام
@@ -62,7 +62,7 @@ Standard library only, Python 3.9+.
 | AR006 | Arabic Word run without a complex-script font |
 
 ```bash
-pip install git+https://github.com/<ORG>/arabic-rtl-kit
+pip install git+https://github.com/mudabbir-ai/arabic-rtl-kit
 arabic-rtl-kit check report.docx index.html --json
 arabic-rtl-kit fix notes.txt -o notes-fixed.txt
 ```
