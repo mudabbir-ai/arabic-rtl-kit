@@ -25,7 +25,7 @@
 يتطلب Python 3.10 أو أحدث، ولا يحتاج أي مكتبة إضافية.
 
 ```bash
-pip install git+https://github.com/mudabbir-ai/arabic-rtl-kit
+pip install arabic-rtl-kit
 ```
 
 ### الاستخدام
@@ -73,7 +73,7 @@ Standard library only, Python 3.10+.
 | AR000 | Check incomplete: stopped after 1,000 findings in one file (an error, so CI never passes on a partial check) |
 
 ```bash
-pip install git+https://github.com/mudabbir-ai/arabic-rtl-kit
+pip install arabic-rtl-kit
 arabic-rtl-kit check report.docx index.html data.csv --json
 arabic-rtl-kit fix notes.txt -o notes-fixed.txt
 ```

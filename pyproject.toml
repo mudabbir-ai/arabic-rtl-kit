@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "arabic-rtl-kit"
-version = "0.1.0"
+version = "0.1.1"
 description = "Check and fix Arabic right-to-left text issues in text, CSV, HTML and Word files"
 readme = "README.md"
 license = "MIT"

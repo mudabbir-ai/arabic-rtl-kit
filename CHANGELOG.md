@@ -1,5 +1,12 @@
 # Changelog · سجل الإصدارات
 
+## 0.1.1 — 2026-12-11
+
+Packaging only · تغييرات في التوزيع فقط، دون أي تغيير في القواعد أو السلوك.
+
+- Published on PyPI: install with `pip install arabic-rtl-kit` (README updated). Releases are published from GitHub Actions with PyPI Trusted Publishing (no stored token) and need a maintainer's approval.
+- New test: the version in `pyproject.toml` and `arabic_rtl_kit.__version__` must match.
+
 ## 0.1.0 — 2026-12-07
 
 First release · الإصدار الأول.
