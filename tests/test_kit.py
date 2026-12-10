@@ -1301,3 +1301,14 @@ def test_docs_have_no_unpaired_backtick_runs():
                 continue
             bare = re.sub(r"`` ``` ``", "", line)
             assert "```" not in bare, f"{doc.name}:{n}: wrap ``` as `` ``` ``"
+
+
+def test_version_matches_pyproject():
+    # The release workflow checks the tag against pyproject.toml; the CLI
+    # prints __version__. Both must name the same release.
+    import re
+    import arabic_rtl_kit
+    root = Path(__file__).resolve().parent.parent
+    text = (root / "pyproject.toml").read_text(encoding="utf-8")
+    m = re.search(r'^version\s*=\s*"([^"]+)"', text, re.M)
+    assert m and m.group(1) == arabic_rtl_kit.__version__
